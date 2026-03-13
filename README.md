@@ -1,4 +1,4 @@
-# 🌐 IP Address Information Lookup (Node.js)
+# 🌐 IP Address Information Lookup
 
 A lightweight Node.js script that retrieves and displays detailed information about your **public IP address** directly in the terminal.
 
