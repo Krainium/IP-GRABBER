@@ -171,7 +171,7 @@ const ip = ipFromHTML !== "N/A" ? ipFromHTML : jsonData.ip || "N/A";
 
     printLine(60);
     console.log(
-      `\n  ${colors.gray}Source: ///${colors.reset}\n`
+      `\n  ${colors.gray}Source: //https://ipinfo.io//${colors.reset}\n`
     );
   } catch (err) {
     console.error(
