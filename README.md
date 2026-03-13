@@ -132,5 +132,6 @@ MIT License
 ---
 
 ## 👨‍💻 Author
+Made with ❤️ by krainium
 
 If you find this project useful, consider ⭐ starring the repository.
