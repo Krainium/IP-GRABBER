@@ -1,61 +1,42 @@
 # 🌐 IP Address Information Lookup
 
-A lightweight Node.js script that retrieves and displays detailed information about your **public IP address** directly in the terminal.
-
-The script queries **ipinfo.io** to gather network and geographic data about your IP and presents it in a clean, color-formatted output for easy reading.
+Lightweight Node.js script that retrieves and displays detailed information about your public IP address directly in the terminal. Queries ipinfo.io for network and geographic data and presents it in clean, color-formatted output.
 
 ---
 
 ## ✨ Features
 
-* 🌍 Detects your **public IP address**
-* 📡 Displays **ASN and ISP information**
-* 🏢 Shows the **organization/company** associated with the IP
-* 🗺️ Displays **location details** (city, region, country)
-* 📍 Shows **coordinates and timezone**
-* 🎨 Clean **color-formatted terminal output**
-* ⚡ Fetches data from both **HTML and JSON endpoints** for reliability
-* 📊 Structured output sections:
-
-  * IP Address
-  * Network Details
-  * Location Details
-  * Privacy / ASN Type
+- 🌍 Detects your public IP address
+- 📡 Displays ASN and ISP information
+- 🏢 Shows the organization associated with the IP
+- 🗺️ Location details — city, region, country
+- 📍 Coordinates and timezone
+- 🎨 Color-formatted terminal output
+- ⚡ Fetches from both HTML and JSON endpoints for reliability
 
 ---
 
 ## 🧰 Requirements
 
-* **Node.js 16+**
-
-### Node Modules
-
-This script only uses built-in Node.js modules:
-
-* `https`
-
-No external dependencies are required.
+- Node.js 16+
+- No external dependencies — uses only built-in `https` module
 
 ---
 
 ## 📦 Installation
 
-Clone the repository:
-
-```
+```bash
 git clone https://github.com/krainium/ip-info-lookup.git
 cd ip-info-lookup
 ```
 
-Since the script only uses Node’s built-in modules, **no dependency installation is needed**.
+No `npm install` needed.
 
 ---
 
 ## 🚀 Usage
 
-Run the script using Node.js:
-
-```
+```bash
 node get-ip.js
 ```
 
@@ -87,7 +68,6 @@ node get-ip.js
 
 🔒 PRIVACY & ASN TYPE
   ASN Type          ISP
-  Privacy           See ipinfo.io/privacy
   Anycast           False
 ```
 
@@ -95,14 +75,9 @@ node get-ip.js
 
 ## 📡 Data Source
 
-Information is retrieved from:
-
-* https://ipinfo.io
-
-Endpoints used:
-
-* `https://ipinfo.io/what-is-my-ip`
-* `https://ipinfo.io/json`
+Data retrieved from [ipinfo.io](https://ipinfo.io):
+- `https://ipinfo.io/what-is-my-ip`
+- `https://ipinfo.io/json`
 
 ---
 
@@ -110,28 +85,20 @@ Endpoints used:
 
 ```
 ip-info-lookup/
-│
-├── get-ip.js
-└── README.md
+  get-ip.js
+  README.md
 ```
 
 ---
 
 ## ⚠️ Notes
 
-* This tool retrieves **public IP information only**.
-* Data accuracy depends on the information provided by **ipinfo.io**.
-* The script is intended for **educational, debugging, and informational purposes**.
+- Retrieves public IP information only
+- Data accuracy depends on ipinfo.io
+- Intended for educational, debugging, and informational purposes
 
 ---
 
 ## 📜 License
 
-MIT License
-
----
-
-## 👨‍💻 Author
-Made with ❤️ by krainium
-
-If you find this project useful, consider ⭐ starring the repository.
+MIT
